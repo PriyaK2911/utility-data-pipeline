@@ -4,7 +4,6 @@ files = {
     "substations": "substations.csv",
     "lines": "transmission_lines.csv",
 }
-
 for name, path in files.items():
     df = pd.read_csv(path)
     print(f"\n===== {name} =====")
